@@ -3,31 +3,219 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MacroScan terms</title>
-  <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var storedTheme = localStorage.getItem("macroscan-theme");
+      if (storedTheme === "light" || storedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", storedTheme);
+      }
+    } catch (error) {}
+  </script>
+  <title>Terms of use — MacroScan</title>
+  <meta name="description" content="Terms of use for the MacroScan iPhone app and website, including plans, subscriptions, the halal check, and UK consumer rights.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://getmacroscan.com/terms.html">
+  <meta property="og:site_name" content="MacroScan">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Terms of use — MacroScan">
+  <meta property="og:description" content="Terms of use for MacroScan, including plans, subscriptions and UK consumer rights.">
+  <meta property="og:url" content="https://getmacroscan.com/terms.html">
+  <meta property="og:image" content="https://getmacroscan.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Terms of use — MacroScan">
+  <meta name="twitter:description" content="Terms of use for MacroScan, including plans, subscriptions and UK consumer rights.">
+  <meta name="twitter:image" content="https://getmacroscan.com/og.png">
+  <meta name="twitter:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="bar">
-    <a class="mark" href="index.html">MacroScan</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="support.html">Support</a>
-      <a href="terms.html" aria-current="page">Terms</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="currentColor"/>
+          <g fill="#ffffff">
+            <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+            <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+            <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+            <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+            <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+          </g>
+        </svg>
+        <span>MacroScan</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/index.html#how">How it works</a>
+        <a href="/index.html#features">Features</a>
+        <a href="/index.html#halal">Halal</a>
+        <a href="/index.html#pricing">Pricing</a>
+        <a href="/index.html#students">Students</a>
+        <a href="/support.html">Support</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="burger" aria-hidden="true"></span>
+          <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
   </header>
-  <main class="sheet">
-    <p class="eyebrow">Terms of use</p>
-    <h1>How MacroScan is offered.</h1>
-    <p class="updated">Updated 16 December 2026.</p>
-    <p>MacroScan is a personal food log. You can use the free features without an account. An account is optional and is used to sync the diary you choose to save.</p>
-    <p>Free use includes manual logging and three barcode or photo scans a day. History for days other than today, the Insights screen, and scans after the third each day are part of an optional subscription.</p>
-    <p>MacroScan Pro and the student subscription are auto-renewing subscriptions sold by Apple. The price, the length of any free trial, and the billing period are shown in the app from the App Store before you subscribe. Payment is charged to your Apple ID. The subscription renews unless you cancel at least 24 hours before the end of the current period.</p>
-    <p>Student prices are offered only after you sign in and confirm a UK university email address with a one-time code. That check lasts 12 months and then has to be repeated. Student access is the same as Pro.</p>
-    <p>Apple’s Licensed Application End User License Agreement applies to the download, together with these terms: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</p>
-    <p>Nutrition figures come from what you enter and from Open Food Facts. The halal check is a reading of that product data. It is not a certification and it is not medical, dietary or religious advice. Check the packet.</p>
-    <p>You can delete an account from Profile. That removes the synced diary from the account and then clears the copy on the device.</p>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="eyebrow">Terms</p>
+      <h1>Terms of use</h1>
+      <p class="lede">The agreement for using the MacroScan iPhone app and this website.</p>
+      <p class="meta">Effective <time datetime="2026-12-16">16 December 2026</time></p>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#agreement">This agreement</a></li>
+          <li><a href="#eligibility">Eligibility</a></li>
+          <li><a href="#account">Your account</a></li>
+          <li><a href="#plans">Free plan and subscriptions</a></li>
+          <li><a href="#student">Student plan</a></li>
+          <li><a href="#use">Acceptable use</a></li>
+          <li><a href="#nutrition">Nutrition and halal information</a></li>
+          <li><a href="#ip">Intellectual property</a></li>
+          <li><a href="#ending">Ending access</a></li>
+          <li><a href="#liability">Liability</a></li>
+          <li><a href="#law">Governing law</a></li>
+          <li><a href="#changes">Changes</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <article class="prose">
+        <h2 id="agreement">This agreement</h2>
+        <p>These terms are a contract between you and Zeyad Abdo, trading as MacroScan, a sole trader in the United Kingdom. They cover the MacroScan iPhone app and the website at getmacroscan.com.</p>
+        <p>By creating an account, using the app, or buying a subscription, you agree to these terms. If you do not agree, do not use MacroScan.</p>
+        <p>The iPhone app is downloaded from the App Store. Apple’s standard licence terms for apps also apply to that download. Apple’s terms apply to the payment. These terms apply to your use of MacroScan. If a point is required by Apple’s standard terms and conflicts with these terms, Apple’s term applies to that point only.</p>
+
+        <h2 id="eligibility">Eligibility</h2>
+        <p>You must be at least 13 years old. MacroScan is not for children under 13.</p>
+        <p>If you are under 18, you may use MacroScan only if a parent or guardian agrees to these terms and is responsible for any purchase. Purchases are made with an Apple ID, and Apple may require the account holder to approve them.</p>
+
+        <h2 id="account">Your account</h2>
+        <p>You sign in with Apple or Google. You are responsible for activity on your account and for keeping access to that sign-in. Tell us at <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a> if you think someone else is using your account.</p>
+        <p>Information you give us, including a student email, must be yours and accurate. You can delete your account in the app. Deletion is described in the <a href="/privacy.html">privacy policy</a>. Deleting the account does not, by itself, cancel a subscription billed by Apple.</p>
+
+        <h2 id="plans">Free plan and subscriptions</h2>
+        <p>MacroScan has three plans:</p>
+        <ul>
+          <li><strong>Free.</strong> 3 scans a day, calorie and macro logging for those scans, meal reminders, and the halal check.</li>
+          <li><strong>Pro.</strong> £4.99 a month or £34.99 a year. Unlimited scans, history and insights, and everything in Free.</li>
+          <li><strong>Student.</strong> £2.49 a month or £17.49 a year for verified UK students. The same features as Pro. The plan is also there to help students find halal foods. The halal check itself is free on every plan.</li>
+        </ul>
+        <p>The price you confirm in the app is the price that applies. Apple may show that price in your local currency. Prices can change for a future period. A change does not apply to a period you have already paid for. Where Apple’s rules require notice of a price change, Apple gives that notice.</p>
+        <p>Pro and Student are auto-renewing subscriptions sold and billed by Apple. Payment is charged to your Apple ID. The subscription renews for the same length of time unless you cancel at least 24 hours before the end of the current period.</p>
+        <p>Manage or cancel a subscription in your Apple ID settings: on your iPhone, open Settings, tap your name, then Subscriptions. You can also manage subscriptions from the App Store. We cannot cancel an Apple subscription for you. Deleting the MacroScan app, or deleting your MacroScan account, does not cancel the subscription.</p>
+        <p>We do not receive your card number. Refund requests for a subscription are handled by Apple. Nothing in these terms takes away rights you have under the Consumer Rights Act 2015, including where a digital service is not as described, not of satisfactory quality, or not fit for a particular purpose that you made known.</p>
+        <p>If you agree to immediate access to a subscription, you may lose a statutory right to cancel only because you changed your mind, where the law allows that. Rights you have when the service is faulty are not affected.</p>
+
+        <h2 id="student">Student plan</h2>
+        <p>The Student plan is for current students at a UK university or other UK higher-education provider, as the app describes at the time you subscribe. You must complete verification in the app with a UK student email that is yours.</p>
+        <p>We may ask you to verify again so the price stays with current students. If you do not qualify, or you do not complete a further check when we ask, we may end the Student price. You can keep using the free plan, or subscribe to Pro.</p>
+        <p>The Student plan is personal to you. Do not share it, sell it, or verify with an email that is not yours.</p>
+
+        <h2 id="use">Acceptable use</h2>
+        <p>Use MacroScan lawfully and only for your own food log. You must not:</p>
+        <ul>
+          <li>break the law, or encourage someone else to</li>
+          <li>probe, disrupt, overload or attempt to break the service</li>
+          <li>access another person’s account or data</li>
+          <li>upload anything unlawful, harmful, or infringing</li>
+          <li>use nutrition or halal information from the app to mislead someone</li>
+          <li>resell, rent or share a subscription</li>
+          <li>copy the app or this website except where the law allows it</li>
+          <li>scrape the service to build a competing product or dataset</li>
+        </ul>
+        <p>We may suspend or close access if you break these terms, if we must do so for a legal reason, or to protect other people.</p>
+
+        <h2 id="nutrition">Nutrition and halal information</h2>
+        <p>MacroScan estimates calories and macros from barcodes, meals and food photos. Estimates can be wrong. They can differ from the packet, from what you actually ate, and from a laboratory test. They are not medical advice, not dietary advice for a health condition, and not a prescription.</p>
+        <p>Talk to a doctor or a registered dietitian about your health, an allergy, or how you eat. Do not use MacroScan as your only source for a decision that could affect your health.</p>
+        <p>The halal check is a guide based on the product information available to us at the time. It is not a religious ruling, a fatwa, or a halal certification. Ingredients, suppliers and certificates change. Always read the label and rely on a certification you trust. Do not treat MacroScan as a substitute for checking the food yourself, especially where dietary law, an allergy or a medical need is involved.</p>
+        <p>We do not promise that every barcode or meal will be recognised, or that the app will be available without interruption. We do not promise a particular health result. These limits do not affect rights that the law does not allow us to exclude.</p>
+
+        <h2 id="ip">Intellectual property</h2>
+        <p>The app, this website, the MacroScan name and logo, and our text and design belong to Zeyad Abdo, trading as MacroScan, or to our licensors. You do not acquire any right in them except the right to use the service under these terms.</p>
+        <p>You keep ownership of the photos and other content you submit. You grant us a non-exclusive licence to host, store, display and analyse that content only so we can run MacroScan for you. The licence ends when the content has been deleted from our systems, including short-lived backups.</p>
+        <p>If you send us a suggestion, we may use it to improve MacroScan without an obligation to pay you or to adopt it.</p>
+
+        <h2 id="ending">Ending access</h2>
+        <p>You may stop using MacroScan at any time and delete your account in the app. Cancel any Apple subscription separately if you do not want to be billed again.</p>
+        <p>We may suspend or end access if you break these terms, if we have to for a legal reason, or if we withdraw the app. If we withdraw a paid feature during a period you have already paid for, write to us. Your statutory rights remain, and you can also raise a billing question with Apple.</p>
+
+        <h2 id="liability">Liability</h2>
+        <p>Nothing in these terms limits or excludes liability for death or personal injury caused by negligence, for fraud or fraudulent misrepresentation, or for any other liability that cannot legally be limited or excluded.</p>
+        <p>If you are a consumer, you have rights under the Consumer Rights Act 2015. Digital content and digital services must be as described, of satisfactory quality, and fit for a particular purpose made known to us. Those rights are not affected by anything in these terms. We are responsible for foreseeable loss or damage caused by our failure to use reasonable care and skill, or by our breach of these terms.</p>
+        <p>We are not responsible for loss that is not a foreseeable result of our breaking these terms or our failing to use reasonable care, for decisions you make about food, health or religious observance based on estimates in the app, or for the App Store, Apple’s payment system, or Apple or Google sign-in being unavailable.</p>
+        <p>MacroScan is a consumer app. If you use it for business purposes, then to the extent the law allows, our total liability to you in any 12 month period is limited to the fees you paid for MacroScan in the previous 12 months, or £50 if you paid nothing. That cap does not apply to liability that cannot legally be limited.</p>
+        <p>If a court finds that part of these terms cannot be enforced, the rest still applies.</p>
+
+        <h2 id="law">Governing law</h2>
+        <p>These terms are governed by the law of England and Wales. The courts of England and Wales will hear claims. If you live in Scotland or Northern Ireland, you may also bring a claim in your local courts. Nothing in this section removes a mandatory protection of the part of the United Kingdom where you live.</p>
+        <p>We may transfer this contract if MacroScan changes hands. We will tell you if that happens. You may not transfer your account to someone else.</p>
+
+        <h2 id="changes">Changes</h2>
+        <p>We may update these terms. The new effective date will appear at the top of this page. If a change is material, we will give you reasonable notice in the app or by email before it applies to you.</p>
+        <p>If you do not agree to a material change, stop using MacroScan and cancel your subscription before the change applies. A change does not reduce rights you already have for a period you have paid for. If you are a consumer, a change that the law treats as unfair does not bind you.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>Zeyad Abdo, trading as MacroScan<br>United Kingdom<br><a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+      </article>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="/index.html">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <g fill="#ffffff">
+              <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+              <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+              <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+              <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+              <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+            </g>
+          </svg>
+          <span>MacroScan</span>
+        </a>
+        <p>Scan food, meals and barcodes. Log calories and macros. The halal check is free on every plan.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html" aria-current="page">Terms</a>
+        <a href="/support.html">Support</a>
+        <a href="/index.html#partners">Partners</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© 2026 MacroScan</p>
+        <p>Zeyad Abdo, United Kingdom</p>
+        <p><a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/site.js"></script>
 </body>
 </html>

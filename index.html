@@ -3,55 +3,502 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MacroScan</title>
-  <meta name="description" content="MacroScan is a personal food log. Scan a barcode, log the portion, and see calories and macros for the day.">
-  <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var storedTheme = localStorage.getItem("macroscan-theme");
+      if (storedTheme === "light" || storedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", storedTheme);
+      }
+    } catch (error) {}
+  </script>
+  <title>MacroScan — Scan food. Log calories and macros.</title>
+  <meta name="description" content="MacroScan is an iPhone app that scans food, meals and barcodes to log calories and macros. The halal check is free. Three scans a day, or go unlimited with Pro or the UK student plan.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://getmacroscan.com/">
+  <meta property="og:site_name" content="MacroScan">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="MacroScan — Scan food. Log calories and macros.">
+  <meta property="og:description" content="Scan barcodes and meals, log calories and macros, and use a halal check that is free on every plan.">
+  <meta property="og:url" content="https://getmacroscan.com/">
+  <meta property="og:image" content="https://getmacroscan.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MacroScan — Scan food. Log calories and macros.">
+  <meta name="twitter:description" content="Scan barcodes and meals, log calories and macros, and use a halal check that is free on every plan.">
+  <meta name="twitter:image" content="https://getmacroscan.com/og.png">
+  <meta name="twitter:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MacroScan",
+    "operatingSystem": "iOS",
+    "applicationCategory": "LifestyleApplication",
+    "url": "https://getmacroscan.com/",
+    "description": "Scan food, meals and barcodes to log calories and macros, with a free halal check.",
+    "author": { "@type": "Person", "name": "Zeyad Abdo" },
+    "offers": [
+      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "GBP", "description": "3 scans a day and a halal check.", "availability": "https://schema.org/PreOrder" },
+      { "@type": "Offer", "name": "Pro monthly", "price": "4.99", "priceCurrency": "GBP", "availability": "https://schema.org/PreOrder" },
+      { "@type": "Offer", "name": "Pro yearly", "price": "34.99", "priceCurrency": "GBP", "availability": "https://schema.org/PreOrder" },
+      { "@type": "Offer", "name": "Student monthly", "price": "2.49", "priceCurrency": "GBP", "availability": "https://schema.org/PreOrder" },
+      { "@type": "Offer", "name": "Student yearly", "price": "17.49", "priceCurrency": "GBP", "availability": "https://schema.org/PreOrder" }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="bar">
-    <a class="mark" href="index.html">MacroScan</a>
-    <nav>
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="support.html">Support</a>
-      <a href="terms.html">Terms</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="currentColor"/>
+          <g fill="#ffffff">
+            <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+            <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+            <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+            <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+            <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+          </g>
+        </svg>
+        <span>MacroScan</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/index.html#how">How it works</a>
+        <a href="/index.html#features">Features</a>
+        <a href="/index.html#halal">Halal</a>
+        <a href="/index.html#pricing">Pricing</a>
+        <a href="/index.html#students">Students</a>
+        <a href="/support.html">Support</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="burger" aria-hidden="true"></span>
+          <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
   </header>
-  <main class="hero">
-    <div>
-      <p class="eyebrow">Food log</p>
-      <h1>Scan a barcode. Watch the day add up.</h1>
-      <p class="lede">MacroScan keeps calories, protein, carbs, fat and fibre on your phone. An account is optional. A free halal check reads the product ingredients. MacroScan Pro, and a student price after a university email check, unlock history beyond today and Insights.</p>
-      <div class="actions">
-        <a class="button" href="support.html">Get help</a>
-        <a class="quiet" href="privacy.html">Privacy policy</a>
+
+  <main id="main">
+    <section class="hero" id="get-app">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">iPhone app</p>
+          <h1>Scan food. <span class="line">Log calories and macros.</span></h1>
+          <p class="lede">Point the camera at a barcode or a meal. MacroScan logs the day, and a halal check is included at no charge. The free plan covers 3 scans a day. Pro and the Student plan unlock unlimited scans, history and insights.</p>
+          <div class="hero-actions">
+            <p class="store-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <rect x="7" y="2.5" width="10" height="19" rx="2.2"/>
+                <circle cx="12" cy="18.2" r="0.8" fill="currentColor" stroke="none"/>
+              </svg>
+              <span>
+                <small>Coming soon</small>
+                <strong>on the App Store</strong>
+              </span>
+            </p>
+            <a class="text-link" href="#pricing">See pricing</a>
+          </div>
+          <ul class="reassure">
+            <li>3 scans a day on the free plan</li>
+            <li>Halal check included</li>
+            <li>Delete your account in the app</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="phone-wrap" aria-hidden="true">
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="island"></div>
+                <div class="status">
+                  <span>9:41</span>
+                  <svg viewBox="0 0 68 14" width="68" height="14" aria-hidden="true">
+                    <rect x="0" y="8" width="3" height="5" rx="0.6" fill="#14241c"/>
+                    <rect x="5" y="6" width="3" height="7" rx="0.6" fill="#14241c"/>
+                    <rect x="10" y="4" width="3" height="9" rx="0.6" fill="#14241c"/>
+                    <rect x="15" y="2" width="3" height="11" rx="0.6" fill="#14241c"/>
+                    <rect x="46" y="2.5" width="16" height="9" rx="2" fill="none" stroke="#14241c" stroke-width="1.2"/>
+                    <rect x="48" y="4.5" width="10" height="5" rx="1" fill="#14241c"/>
+                    <rect x="63" y="5.5" width="1.6" height="3" rx="0.4" fill="#14241c"/>
+                  </svg>
+                </div>
+                <div class="app-pad">
+                  <p class="app-kicker">Scan result</p>
+                  <div class="result-card">
+                    <div class="food-shot">
+                      <span class="scanline"></span>
+                      <svg class="bowl" viewBox="0 0 280 150" focusable="false">
+                        <ellipse cx="140" cy="128" rx="100" ry="14" fill="#d5e7dc"/>
+                        <path d="M48 98c6 26 44 40 92 40s86-14 92-40V86H48v12z" fill="#fbfcfb" stroke="#d3e4da"/>
+                        <ellipse cx="140" cy="92" rx="70" ry="18" fill="#f3e2c2"/>
+                        <ellipse cx="114" cy="84" rx="28" ry="13" fill="#8ed07a"/>
+                        <ellipse cx="166" cy="86" rx="26" ry="12" fill="#4eae62"/>
+                        <ellipse cx="140" cy="76" rx="22" ry="11" fill="#e8b48a"/>
+                        <circle cx="102" cy="90" r="6.5" fill="#e36b4a"/>
+                        <circle cx="174" cy="80" r="5" fill="#f0b429"/>
+                      </svg>
+                      <span class="example-pill">Example</span>
+                    </div>
+                    <p class="result-name">Chicken rice bowl</p>
+                    <p class="result-sub">Lunch · 1 bowl</p>
+                    <p class="kcal"><strong>548</strong><span>kcal</span></p>
+                    <div class="macro-cols">
+                      <div>
+                        <b>38g</b>
+                        <span class="protein">Protein</span>
+                        <div class="bar"><i class="protein" style="width:76%"></i></div>
+                      </div>
+                      <div>
+                        <b>49g</b>
+                        <span class="carbs">Carbs</span>
+                        <div class="bar"><i class="carbs" style="width:58%"></i></div>
+                      </div>
+                      <div>
+                        <b>16g</b>
+                        <span class="fat">Fat</span>
+                        <div class="bar"><i class="fat" style="width:36%"></i></div>
+                      </div>
+                    </div>
+                    <div class="halal-row">
+                      <strong>Halal check</strong>
+                      <span>Guide only. Check the label.</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="home-bar"></div>
+              </div>
+            </div>
+          </div>
+          <p class="caption">Example screen. The meal, numbers and halal line are illustrative.</p>
+        </div>
       </div>
-      <div class="steps">
-        <article>
-          <h2>Scan</h2>
-          <p>Point the camera at a barcode, or type the number underneath.</p>
-        </article>
-        <article>
-          <h2>Log</h2>
-          <p>Choose grams or a serving. Add a photo if you want one.</p>
-        </article>
-        <article>
-          <h2>See the day</h2>
-          <p>A calorie ring and four macros, against targets you can edit.</p>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Three steps. Then it’s logged.</h2>
+          <p class="lede">Scan a barcode, a packet or a plate. Check what came back. Save it to the day if it looks right.</p>
+        </div>
+        <div class="steps">
+          <article class="card reveal">
+            <div class="step-num">1</div>
+            <h3>Scan</h3>
+            <p>Open the camera on a barcode, a packet or a meal.</p>
+          </article>
+          <article class="card reveal">
+            <div class="step-num">2</div>
+            <h3>Check</h3>
+            <p>Review calories, protein, carbs, fat and the halal guide before you save.</p>
+          </article>
+          <article class="card reveal">
+            <div class="step-num">3</div>
+            <h3>Log</h3>
+            <p>Add it to your day. Turn on a reminder if you want a nudge later.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Features</p>
+          <h2>A clear picture of what you eat.</h2>
+          <p class="lede">The free plan is enough to try the habit. Pro and Student are there when you want the full log.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card reveal">
+            <div class="icon-bubble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 12h8"/>
+              </svg>
+            </div>
+            <h3>Instant scan</h3>
+            <p>Point the camera at a barcode or a meal. MacroScan reads it so the log does not start with a blank form.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon-bubble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 20V11M10 20V6M16 20v-7M20 20V9"/>
+              </svg>
+            </div>
+            <h3>Macros and calories</h3>
+            <p>See calories, protein, carbs and fat for what you just scanned, and for the day as it adds up.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon-bubble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8.2 10.6l1.6 1.6 3.2-3.2"/>
+              </svg>
+            </div>
+            <h3>Halal check</h3>
+            <p>A guide to the food in front of you, free on every plan. It is not a certification. Check the label.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon-bubble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 13a8 8 0 1 0 2.2-5.5"/><path d="M4 4v4h4"/><path d="M12 8v5l3 2"/>
+              </svg>
+            </div>
+            <h3>History and insights</h3>
+            <p>Pro and Student keep the days you have logged and turn them into a clearer view of how you eat.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon-bubble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9a6 6 0 1 1 12 0c0 7 2 7 2 7H4s2 0 2-7"/><path d="M10 19a2 2 0 0 0 4 0"/>
+              </svg>
+            </div>
+            <h3>Reminders</h3>
+            <p>Notifications can nudge you to log a meal. You choose what you want to hear, and you can turn them off.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon-bubble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>
+              </svg>
+            </div>
+            <h3>Privacy-first</h3>
+            <p>Sign in with Apple or Google. We don’t sell your data. You can delete your account in the app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-halal" id="halal">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">Free for everyone</p>
+          <h2>A halal check, on every plan.</h2>
+          <p class="lede">The check is included whether you are on the free plan, Pro or Student. It reads the information we have for that food so you can pause before you eat. The Student plan is priced to help students keep using it while they look for halal food.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Free on the 3-scan plan, and on Pro and Student</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>A guide, not a certification and not a religious ruling</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Always read the packet and a certification you trust</li>
+          </ul>
+        </div>
+        <article class="guide-card reveal">
+          <header>
+            <p class="eyebrow">Example only</p>
+            <h3>How to read a result</h3>
+            <p>Chicken rice bowl · illustrative</p>
+          </header>
+          <div class="guide-row">
+            <strong>What you see</strong>
+            <p>A short halal guide based on the ingredients available for that food.</p>
+          </div>
+          <div class="guide-row">
+            <strong>What it is not</strong>
+            <p>A certification, a religious ruling, or a reason to skip the label.</p>
+          </div>
+          <div class="guide-row">
+            <strong>What to do</strong>
+            <p>Read the packet and trust a certification you recognise.</p>
+          </div>
         </article>
       </div>
-    </div>
-    <div class="ring-card" aria-hidden="true">
-      <div class="ring"><strong>1,462</strong></div>
-      <div class="macros">
-        <span class="protein">Protein<b>82g</b></span>
-        <span class="carbs">Carbs<b>171g</b></span>
-        <span class="fat">Fat<b>47g</b></span>
-        <span class="fibre">Fibre<b>15g</b></span>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Pricing</p>
+          <h2>Straightforward plans.</h2>
+          <p class="lede">Start with 3 scans a day. Move to Pro or the Student plan when you want unlimited scans, history and insights. Subscribe in the app. The listing is coming soon on the App Store.</p>
+        </div>
+        <div class="grid-3">
+          <article class="price-card reveal">
+            <p class="plan-kicker">Free</p>
+            <p class="amount">Free</p>
+            <p class="price-year">3 scans a day</p>
+            <ul class="ticks">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>3 scans a day</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Calories and macros</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Halal check</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Meal reminders</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Sign in with Apple or Google</li>
+            </ul>
+          </article>
+          <article class="price-card featured reveal">
+            <p class="plan-kicker">Full access</p>
+            <p class="amount">£4.99</p>
+            <p class="price-year">a month, or £34.99 a year</p>
+            <ul class="ticks">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Unlimited scans</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>History and insights</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Halal check included</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Everything in Free</li>
+            </ul>
+          </article>
+          <article class="price-card reveal">
+            <p class="plan-kicker">UK students</p>
+            <p class="amount">£2.49</p>
+            <p class="price-year">a month, or £17.49 a year</p>
+            <ul class="ticks">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Everything in Pro</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>For verified UK students</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Helps you find halal foods</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>You may be asked to verify again</li>
+            </ul>
+            <p class="price-year"><a href="#students">Who can join</a></p>
+          </article>
+        </div>
+        <p class="fine">Prices are in pounds sterling. The price you confirm in the app is the price charged, and Apple may show it in your local currency. Subscriptions renew until you cancel in your Apple ID settings. The halal check stays free on every plan.</p>
       </div>
-    </div>
+    </section>
+
+    <section class="section" id="students" style="padding-top:0">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">Students</p>
+          <h2>The same Pro features, at a student price.</h2>
+          <p class="lede">The Student plan is for verified UK students. It costs £2.49 a month or £17.49 a year, and it includes unlimited scans, history and insights — the same as Pro. It is there to help you find halal foods, whether that is a canteen, a shop near campus or a meal between lectures. The halal check itself stays free even if you do not subscribe.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Verify with a UK student email in the app</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>We may ask you to verify again</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Questions go to <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></li>
+          </ul>
+        </div>
+        <aside class="student-card reveal">
+          <p class="eyebrow">Student plan</p>
+          <p class="amount">£2.49</p>
+          <p class="price-year">a month, or £17.49 a year</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Same as Pro</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Verified UK students</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.4 3.2 8.3l1.2-1.2 1.9 1.9 4.4-4.4 1.2 1.2z"/></svg>Halal check included</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="faq" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions, answered.</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary><h3>What is MacroScan?</h3></summary>
+            <p>An iPhone app that scans food, meals and barcodes and logs calories and macros. A halal check is included. You sign in with Apple or Google, and you can delete your account in the app.</p>
+          </details>
+          <details>
+            <summary><h3>How many scans do I get for free?</h3></summary>
+            <p>Three a day. Unlimited scans, history and insights are part of Pro and the Student plan.</p>
+          </details>
+          <details>
+            <summary><h3>Is the halal check included?</h3></summary>
+            <p>Yes. It is free on every plan, including the free plan. It is a guide based on the information available for that food. It is not a religious ruling or a certification. Check the label.</p>
+          </details>
+          <details>
+            <summary><h3>What do Pro and Student include?</h3></summary>
+            <p>Pro is £4.99 a month or £34.99 a year and unlocks unlimited scans, history and insights. The Student plan is £2.49 a month or £17.49 a year for verified UK students. It is the same as Pro, and it helps students find halal foods.</p>
+          </details>
+          <details>
+            <summary><h3>How do I cancel a subscription?</h3></summary>
+            <p>Subscriptions renew through Apple until you cancel. On your iPhone, open Settings, tap your name, then Subscriptions, then MacroScan, then Cancel. Deleting the app does not cancel the subscription. More detail is on the <a href="/support.html">support page</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Can I delete my account?</h3></summary>
+            <p>Yes. Delete it in the app. That is separate from cancelling an Apple subscription. The <a href="/privacy.html">privacy policy</a> explains what deletion removes.</p>
+          </details>
+          <details>
+            <summary><h3>Is the nutrition information medical advice?</h3></summary>
+            <p>No. Calories, macros and the halal check are estimates to help you log what you eat. They are not medical, dietary or religious advice. Read the label, and talk to a qualified professional about your health.</p>
+          </details>
+          <details>
+            <summary><h3>When will it be on the App Store?</h3></summary>
+            <p>The listing is coming soon. For product help, write to <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a>. Partnerships use <a href="mailto:partners@getmacroscan.com">partners@getmacroscan.com</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="partners" id="partners">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Partners and investors</p>
+          <h2>A simple scanner, with a free halal check.</h2>
+          <p class="lede">MacroScan helps people scan food and log calories and macros. The halal check stays free, which matters to shoppers and to students looking for halal food. The Student plan is a lower price for verified UK students, with the same features as Pro. The App Store listing is still on its way, and we would like to hear from brands, food retailers, universities, student unions and investors.</p>
+        </div>
+        <div class="partner-grid">
+          <article class="partner-card reveal">
+            <h3>Brands</h3>
+            <p>You make the food. MacroScan is where someone can see calories, macros and a halal guide when they scan it.</p>
+            <a class="button-on-dark" href="mailto:partners@getmacroscan.com?subject=Brand%20partnership%20with%20MacroScan&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20discuss%20a%20brand%20partnership%20with%20MacroScan.%0A">Email about a brand partnership</a>
+          </article>
+          <article class="partner-card reveal">
+            <h3>Food retailers</h3>
+            <p>Your shoppers already compare meals in the aisle and on the way home. A clear scan is a useful moment.</p>
+            <a class="button-on-dark" href="mailto:partners@getmacroscan.com?subject=Retailer%20partnership%20with%20MacroScan&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20discuss%20a%20retailer%20partnership%20with%20MacroScan.%0A">Email about a retailer partnership</a>
+          </article>
+          <article class="partner-card reveal">
+            <h3>Universities and student unions</h3>
+            <p>The Student plan is priced for verified UK students and is there to help them find halal foods.</p>
+            <a class="button-on-dark" href="mailto:partners@getmacroscan.com?subject=University%20or%20student%20union%20enquiry&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20discuss%20MacroScan%20with%20a%20university%20or%20student%20union.%0A">Email about students</a>
+          </article>
+          <article class="partner-card reveal">
+            <h3>Investors</h3>
+            <p>If you want a conversation about MacroScan before the App Store launch, write to the partnerships address.</p>
+            <a class="button-on-dark" href="mailto:partners@getmacroscan.com?subject=Investor%20enquiry&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20talk%20about%20investing%20in%20MacroScan.%0A">Email an investor enquiry</a>
+          </article>
+        </div>
+        <p class="partner-mail">Partnerships: <a href="mailto:partners@getmacroscan.com">partners@getmacroscan.com</a>. For help with the app, use <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a>.</p>
+      </div>
+    </section>
   </main>
-  <footer>MacroScan is a personal food log. Nutrition lookups use the public Open Food Facts database.</footer>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="/index.html">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <g fill="#ffffff">
+              <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+              <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+              <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+              <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+              <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+            </g>
+          </svg>
+          <span>MacroScan</span>
+        </a>
+        <p>Scan food, meals and barcodes. Log calories and macros. The halal check is free on every plan.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/support.html">Support</a>
+        <a href="/index.html#partners">Partners</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© 2026 MacroScan</p>
+        <p>Zeyad Abdo, United Kingdom</p>
+        <p><a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/site.js"></script>
 </body>
 </html>

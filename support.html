@@ -3,54 +3,157 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MacroScan support</title>
-  <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var storedTheme = localStorage.getItem("macroscan-theme");
+      if (storedTheme === "light" || storedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", storedTheme);
+      }
+    } catch (error) {}
+  </script>
+  <title>Support — MacroScan</title>
+  <meta name="description" content="Help with MacroScan: scanning, restoring purchases, cancelling, student verification, deleting your account, and the halal check. Email support@getmacroscan.com.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://getmacroscan.com/support.html">
+  <meta property="og:site_name" content="MacroScan">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Support — MacroScan">
+  <meta property="og:description" content="Help with scanning, subscriptions, student verification and your account. Email support@getmacroscan.com.">
+  <meta property="og:url" content="https://getmacroscan.com/support.html">
+  <meta property="og:image" content="https://getmacroscan.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Support — MacroScan">
+  <meta name="twitter:description" content="Help with scanning, subscriptions, student verification and your account. Email support@getmacroscan.com.">
+  <meta name="twitter:image" content="https://getmacroscan.com/og.png">
+  <meta name="twitter:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="bar">
-    <a class="mark" href="index.html">MacroScan</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="support.html" aria-current="page">Support</a>
-      <a href="terms.html">Terms</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="currentColor"/>
+          <g fill="#ffffff">
+            <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+            <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+            <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+            <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+            <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+          </g>
+        </svg>
+        <span>MacroScan</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/index.html#how">How it works</a>
+        <a href="/index.html#features">Features</a>
+        <a href="/index.html#halal">Halal</a>
+        <a href="/index.html#pricing">Pricing</a>
+        <a href="/index.html#students">Students</a>
+        <a href="/support.html" aria-current="page">Support</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="burger" aria-hidden="true"></span>
+          <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
   </header>
-  <main class="sheet">
-    <p class="eyebrow">Support</p>
-    <h1>A short guide, and a person to write to.</h1>
-    <p>An account is optional. You can keep using MacroScan without one. If something in the app is stuck, the notes below cover the usual cases.</p>
-    <div class="faq">
-      <article>
-        <h2>How do I log a meal?</h2>
-        <p>On Today, tap the barcode button. Scan the packet, search by name, or type the numbers from the label. Then choose grams or a serving and save.</p>
-      </article>
-      <article>
-        <h2>The barcode was not found.</h2>
-        <p>Open Food Facts does not list every product. Enter the name and the nutrition per 100 grams from the packet. MacroScan remembers that food on this phone for the next scan.</p>
-      </article>
-      <article>
-        <h2>Where is my diary?</h2>
-        <p>Meals, photos, favourites and targets stay on the device. Export a backup from Settings when you want a file you can keep. Importing a backup replaces the log on that device.</p>
-      </article>
-      <article>
-        <h2>Can I change the targets?</h2>
-        <p>Yes. Settings has calories, protein, carbs, fat and fibre. The numbers that ship with the app are a starting point, not advice.</p>
-      </article>
-      <article>
-        <h2>What does the halal badge mean?</h2>
-        <p>It reads ingredients and labels already returned with the product. Halal certified means the product data includes a halal label. No haram ingredients found means the listed ingredients did not match the curated list. Contains haram ingredients names the matches. A doubtful additive is marked check source. It is not a certification. Check the packet. You can hide the badge in Settings.</p>
-      </article>
-      <article>
-        <h2>How do I get the student price?</h2>
-        <p>Sign in, open the subscription sheet, and choose I’m a student. Enter a UK university email. MacroScan emails a one-time code. The check lasts 12 months, then it has to be repeated. The student subscription is the same access as Pro.</p>
-      </article>
-      <article>
-        <h2>Write to us</h2>
-        <p>Email <a href="mailto:zeyadmaeen1-439fgp@mail.grokbot.com">zeyadmaeen1-439fgp@mail.grokbot.com</a>. Include the iPhone model and what you expected to happen.</p>
-      </article>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="eyebrow">Support</p>
+      <h1>How can we help?</h1>
+      <p class="lede">Write to us about a scan, a subscription, student verification, or your account. The App Store listing is coming soon.</p>
+
+      <section class="contact-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p><a class="email" href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+        <p class="meta">We typically reply within 2 business days.</p>
+        <a class="button" href="mailto:support@getmacroscan.com?subject=MacroScan%20support&amp;body=Hello%2C%0A%0APlease%20include%20your%20iPhone%20model%20and%20what%20you%20expected%20to%20happen.%0A">Email support</a>
+      </section>
+
+      <section class="prose" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Common questions</h2>
+      </section>
+      <div class="faq" style="margin-top:14px">
+        <details>
+          <summary><h3>Scanning tips</h3></summary>
+          <p>Use even light and hold the phone steady. For a barcode, keep it flat and fill the frame, and avoid glare on the packet. For a meal, include the whole plate. The free plan includes 3 scans a day, so a clear first shot saves a scan. If a result looks wrong, compare it with the label before you save it.</p>
+        </details>
+        <details>
+          <summary><h3>Restoring purchases</h3></summary>
+          <p>Subscriptions are billed by Apple. If you reinstalled MacroScan or moved to a new iPhone, open the subscription options in the app and choose Restore purchases. Use the same Apple ID you subscribed with. You can also confirm the subscription under Settings, your name, then Subscriptions. If the plan still does not return, email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a> and include the email on your Apple ID. Never send your password.</p>
+        </details>
+        <details>
+          <summary><h3>Cancelling</h3></summary>
+          <p>On your iPhone, open Settings, tap your name, then Subscriptions, then MacroScan, then Cancel. You can also manage subscriptions from the App Store. Cancel at least 24 hours before the period ends if you do not want it to renew. You keep access until the end of the period you have already paid for. Deleting the app, or deleting your MacroScan account, does not cancel the Apple subscription. We cannot cancel it for you.</p>
+        </details>
+        <details>
+          <summary><h3>Student verification</h3></summary>
+          <p>The Student plan is for verified UK students and includes the same features as Pro: unlimited scans, history and insights, at £2.49 a month or £17.49 a year. In the app, choose the Student plan and verify with your UK student email. We may ask you to verify again so the price stays with current students. If verification does not go through, check that you are using your own UK student email and try again, or email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a>.</p>
+        </details>
+        <details>
+          <summary><h3>Deleting your account</h3></summary>
+          <p>You can delete your account in the app. Deletion removes the account and the personal data tied to it, as described in the <a href="/privacy.html">privacy policy</a>. It does not cancel an Apple subscription. Cancel that in your Apple ID settings as well if you do not want to be billed. If deletion fails, email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a> from the address on the account.</p>
+        </details>
+        <details>
+          <summary><h3>Halal check accuracy</h3></summary>
+          <p>The halal check is a guide based on the information available for that food. It can be incomplete, and it can miss a change to a recipe or a supplier. It is not a halal certification and it is not a religious ruling. Read the label and rely on a certification you trust. The check is free on every plan. If a result looks wrong, email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a> with the product name and, if you can, a photo of the ingredient list.</p>
+        </details>
+      </div>
+      <p class="still">Still need a hand? <a href="mailto:support@getmacroscan.com?subject=MacroScan%20support&amp;body=Hello%2C%0A%0APlease%20include%20your%20iPhone%20model%20and%20what%20you%20expected%20to%20happen.%0A">Email support@getmacroscan.com</a>. Partnerships use <a href="mailto:partners@getmacroscan.com">partners@getmacroscan.com</a>.</p>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="/index.html">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <g fill="#ffffff">
+              <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+              <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+              <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+              <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+              <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+            </g>
+          </svg>
+          <span>MacroScan</span>
+        </a>
+        <p>Scan food, meals and barcodes. Log calories and macros. The halal check is free on every plan.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/support.html" aria-current="page">Support</a>
+        <a href="/index.html#partners">Partners</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© 2026 MacroScan</p>
+        <p>Zeyad Abdo, United Kingdom</p>
+        <p><a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/site.js"></script>
 </body>
 </html>

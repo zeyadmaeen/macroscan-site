@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var storedTheme = localStorage.getItem("macroscan-theme");
+      if (storedTheme === "light" || storedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", storedTheme);
+      }
+    } catch (error) {}
+  </script>
+  <title>Page not found — MacroScan</title>
+  <meta name="description" content="That page is not on the MacroScan website.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f5f7f6">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="currentColor"/>
+          <g fill="#ffffff">
+            <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+            <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+            <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+            <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+            <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+          </g>
+        </svg>
+        <span>MacroScan</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/index.html#how">How it works</a>
+        <a href="/index.html#features">Features</a>
+        <a href="/index.html#halal">Halal</a>
+        <a href="/index.html#pricing">Pricing</a>
+        <a href="/index.html#students">Students</a>
+        <a href="/support.html">Support</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="burger" aria-hidden="true"></span>
+          <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page miss">
+    <div class="wrap">
+      <p class="eyebrow">404</p>
+      <h1>We can’t find that page.</h1>
+      <p class="lede">The link may be old, or the address may be mistyped. MacroScan is still here.</p>
+      <p><a class="button" href="/index.html">Back to MacroScan</a></p>
+      <p class="links">
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="/index.html">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <g fill="#ffffff">
+              <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+              <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+              <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+              <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+              <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+            </g>
+          </svg>
+          <span>MacroScan</span>
+        </a>
+        <p>Scan food, meals and barcodes. Log calories and macros. The halal check is free on every plan.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/support.html">Support</a>
+        <a href="/index.html#partners">Partners</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© 2026 MacroScan</p>
+        <p>Zeyad Abdo, United Kingdom</p>
+        <p><a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/site.js"></script>
+</body>
+</html>

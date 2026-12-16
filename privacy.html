@@ -3,36 +3,263 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MacroScan privacy</title>
-  <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var storedTheme = localStorage.getItem("macroscan-theme");
+      if (storedTheme === "light" || storedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", storedTheme);
+      }
+    } catch (error) {}
+  </script>
+  <title>Privacy policy — MacroScan</title>
+  <meta name="description" content="How MacroScan, published by Zeyad Abdo in the United Kingdom, collects and uses personal data under UK GDPR.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://getmacroscan.com/privacy.html">
+  <meta property="og:site_name" content="MacroScan">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Privacy policy — MacroScan">
+  <meta property="og:description" content="How MacroScan collects and uses personal data under UK GDPR.">
+  <meta property="og:url" content="https://getmacroscan.com/privacy.html">
+  <meta property="og:image" content="https://getmacroscan.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy policy — MacroScan">
+  <meta name="twitter:description" content="How MacroScan collects and uses personal data under UK GDPR.">
+  <meta name="twitter:image" content="https://getmacroscan.com/og.png">
+  <meta name="twitter:image:alt" content="MacroScan. Scan food. Log calories and macros. A free halal check on every plan.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="bar">
-    <a class="mark" href="index.html">MacroScan</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="support.html">Support</a>
-      <a href="terms.html">Terms</a>
-      <a href="privacy.html" aria-current="page">Privacy</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="currentColor"/>
+          <g fill="#ffffff">
+            <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+            <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+            <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+            <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+            <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+          </g>
+        </svg>
+        <span>MacroScan</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/index.html#how">How it works</a>
+        <a href="/index.html#features">Features</a>
+        <a href="/index.html#halal">Halal</a>
+        <a href="/index.html#pricing">Pricing</a>
+        <a href="/index.html#students">Students</a>
+        <a href="/support.html">Support</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="burger" aria-hidden="true"></span>
+          <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
   </header>
-  <main class="sheet">
-    <p class="eyebrow">Privacy policy</p>
-    <h1>Your diary can stay on your phone.</h1>
-    <p class="updated">Updated 16 December 2026.</p>
-    <p>MacroScan is a personal food log. You can use it without an account. There is no analytics and no advertising.</p>
-    <p>On the iPhone and Android apps, foods, meals, photos, favourites and targets are stored in a SQLite database on the device. The web preview stores the same log in this browser’s IndexedDB. Uninstalling the app, or clearing the browser’s site data, removes that on-device copy. Export a backup when you want a file you can keep.</p>
-    <p>If you sign in with Apple or Google, MacroScan syncs your email, display name, avatar, daily targets and meals to a database hosted by Supabase so the log can open when you sign in again. Access to those rows is limited to your account. A meal photo is stored with that meal when you are signed in. You can keep using the app without signing in, and the diary then stays only on the device.</p>
-    <p>You can delete the account from Profile. Deletion removes the sign-in user and the synced rows, including the avatar. After that deletion succeeds, MacroScan also clears the log on this device.</p>
-    <p>Student pricing asks for a separate UK university email. MacroScan sends a one-time code to that address and, if the code matches, stores the email domain and the date the check expires. The code is not your password. The check lasts 12 months.</p>
-    <p>When you scan a barcode or search by name, MacroScan sends that barcode or those search words to Open Food Facts at world.openfoodfacts.org to look up public nutrition data. That request does not include your diary, photos, targets or your name. Open Food Facts is a separate organisation and its own privacy policy applies to the request.</p>
-    <p>The halal check reads ingredients, additives and labels already returned with that product. It runs on the device. It does not send a separate request, and it is not a certification.</p>
-    <p>The camera is used to read a barcode and, if you choose, to take a picture of a meal or a profile photo. MacroScan does not record video. A photo stays with that meal or profile. It leaves the device if you are signed in, because the account syncs, or if you export a backup and share that file yourself.</p>
-    <p>A backup is a JSON file that you create and share. MacroScan does not upload the backup file. Importing a backup replaces the log on this device with the file you chose.</p>
-    <p>Meal reminders and the daily summary are notifications scheduled on this device. MacroScan does not send them from a server and does not receive a push token.</p>
-    <p>MacroScan Pro, including the student price, is an optional auto-renewing subscription sold and billed by Apple. The price, trial and renewal period are shown in the app before you subscribe. Apple processes the payment. MacroScan does not receive your card number. The app reads the subscription status from StoreKit on the device.</p>
-    <p>MacroScan is not directed at children under 13. The targets shipped with the app, and any targets suggested from age, height and weight, are a starting point you can edit. They are not medical advice.</p>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="eyebrow">Privacy</p>
+      <h1>Privacy policy</h1>
+      <p class="lede">How MacroScan handles personal data for the iPhone app and this website.</p>
+      <p class="meta">Effective <time datetime="2026-12-16">16 December 2026</time></p>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#who">Who we are</a></li>
+          <li><a href="#data">Data we collect</a></li>
+          <li><a href="#purposes">Purposes and lawful bases</a></li>
+          <li><a href="#sharing">Who we share data with</a></li>
+          <li><a href="#transfers">International transfers</a></li>
+          <li><a href="#retention">How long we keep data</a></li>
+          <li><a href="#deletion">Deleting your account</a></li>
+          <li><a href="#rights">Your rights</a></li>
+          <li><a href="#children">Children</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#website">This website</a></li>
+          <li><a href="#changes">Changes</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <article class="prose">
+        <h2 id="who">Who we are</h2>
+        <p>The controller of your personal data is Zeyad Abdo, trading as MacroScan, in the United Kingdom.</p>
+        <p>Contact us at <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a>. That is the address for privacy requests as well as product support.</p>
+        <p>This policy covers the MacroScan iPhone app and the website at getmacroscan.com. It is written for UK GDPR, the Data Protection Act 2018, and the UK Privacy and Electronic Communications Regulations where they apply.</p>
+
+        <h2 id="data">Data we collect</h2>
+        <p>We collect only what the app needs to run.</p>
+        <ul>
+          <li><strong>Account email and name</strong> from Apple or Google when you sign in. Which details we receive depends on what you agree to share with that sign-in.</li>
+          <li><strong>Meal logs and scan history</strong>, including foods, portions, calories, macros and the days they belong to.</li>
+          <li><strong>Food photos</strong> you take for a scan. Photos are sent for analysis so we can estimate the meal.</li>
+          <li><strong>Purchase status</strong>, so we know whether you have the free plan, Pro or the Student plan. We do not receive your card number. Apple processes the payment.</li>
+          <li><strong>Student email</strong>, if you ask for the Student plan, so we can check that you are a UK student and re-verify when needed.</li>
+          <li><strong>Notification preferences</strong>, so reminders match what you asked for.</li>
+          <li><strong>Device and diagnostic information</strong>, such as app version, device type, language and fault reports, to keep the app reliable and secure.</li>
+        </ul>
+        <p>Using the halal check does not require you to tell us your religion. We do not ask you to state a religious belief. A student email is used to check eligibility for the student price, not to record a religion.</p>
+        <p>We do not sell personal data. We do not use your meals, photos or scans to infer your health or beliefs for advertising, and we do not show third-party ads.</p>
+
+        <h2 id="purposes">Purposes and lawful bases</h2>
+        <p>UK GDPR asks us to say why we are allowed to use personal data. The reasons we rely on are contract (we need it to provide MacroScan), consent (you choose it), legitimate interests (a real need that does not override your rights), and legal obligation. Where information may also be data concerning health, we say so below.</p>
+
+        <div class="basis">
+          <h3>Account email and name</h3>
+          <p><strong>Purpose.</strong> Create your account, keep it secure, and contact you about the service.</p>
+          <p><strong>Lawful basis.</strong> Contract. You cannot hold an account without a way to sign in.</p>
+        </div>
+        <div class="basis">
+          <h3>Meal logs and scan history</h3>
+          <p><strong>Purpose.</strong> Show your log, and, on Pro and Student, history and insights.</p>
+          <p><strong>Lawful basis.</strong> Contract. A food log can say something about how you eat. Where this is also data concerning health, we rely on your explicit consent, which you give by choosing to scan and save meals. You can withdraw that consent by deleting meals or deleting your account. Withdrawal does not affect processing that was lawful before then.</p>
+        </div>
+        <div class="basis">
+          <h3>Food photos</h3>
+          <p><strong>Purpose.</strong> Analyse the photo so we can estimate calories and macros, and keep the photo with the meal if it is part of your log.</p>
+          <p><strong>Lawful basis.</strong> Contract, and explicit consent where the photo is treated as data concerning health, on the same terms as meal logs.</p>
+        </div>
+        <div class="basis">
+          <h3>Purchase status</h3>
+          <p><strong>Purpose.</strong> Know which plan you have, restore a purchase, and keep the limited records the law requires.</p>
+          <p><strong>Lawful basis.</strong> Contract, and legal obligation where a finance or tax rule requires a record.</p>
+        </div>
+        <div class="basis">
+          <h3>Student email</h3>
+          <p><strong>Purpose.</strong> Check that you qualify for the Student plan, contact you about that check, and re-verify so the price stays with current students.</p>
+          <p><strong>Lawful basis.</strong> Contract. The student price is optional. If you do not want to share a student email, you can use the free plan or Pro.</p>
+        </div>
+        <div class="basis">
+          <h3>Notification preferences</h3>
+          <p><strong>Purpose.</strong> Send the reminders you asked for, through notifications, and respect it when you turn them off.</p>
+          <p><strong>Lawful basis.</strong> Consent. You can withdraw consent in the app or in your iPhone notification settings. Service messages that are not reminders, such as a reply to an email you sent us, are sent on the basis of contract or legitimate interests.</p>
+        </div>
+        <div class="basis">
+          <h3>Device and diagnostic information</h3>
+          <p><strong>Purpose.</strong> Fix faults, protect the service, and understand whether the app is working. We do not use this to advertise to you.</p>
+          <p><strong>Lawful basis.</strong> Legitimate interests. Our interest is a reliable and secure app. You can object, as described under Your rights.</p>
+        </div>
+
+        <p>We do not make solely automated decisions that produce legal effects or similarly significant effects about you. Calorie estimates and the halal check are information for you to review. They are not a decision about your health, your diet or your religious practice.</p>
+
+        <h2 id="sharing">Who we share data with</h2>
+        <p>We use service providers who process personal data on our instructions, under contract. They may only use it to provide the service we asked for. The categories are:</p>
+        <ul>
+          <li><strong>Hosting and database providers</strong>, to store your account and your log.</li>
+          <li><strong>Authentication</strong>, so you can sign in with Apple or Google. Apple and Google receive the information needed to complete the sign-in you chose. For that step they act under their own terms.</li>
+          <li><strong>Apple</strong>, for payment processing of subscriptions bought on the App Store. Apple is the seller of record for those purchases.</li>
+          <li><strong>Email delivery providers</strong>, to send verification messages and other service email.</li>
+          <li><strong>Providers that analyse food photos</strong>, including AI image analysis, to return a nutrition estimate for your log. We instruct them to use photos for that analysis and not for their own marketing.</li>
+        </ul>
+        <p>We may also disclose information if the law requires it, or if it is reasonably necessary to protect someone’s safety, our rights, or the rights of another person. We do not sell personal data, and we do not share it for third-party advertising.</p>
+
+        <h2 id="transfers">International transfers</h2>
+        <p>Some providers may process personal data outside the United Kingdom. Where we transfer personal data internationally, we use a lawful safeguard. That may be an adequacy regulation, or the UK International Data Transfer Agreement (or the UK Addendum to the EU standard contractual clauses), with extra measures where they are needed.</p>
+        <p>You can ask us for a summary of those safeguards by emailing <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a>.</p>
+
+        <h2 id="retention">How long we keep data</h2>
+        <p>We keep personal data only for as long as we need it for the purpose we collected it, including any period the law requires.</p>
+        <ul>
+          <li><strong>Account, meal logs and scan history</strong> are kept while your account is open, unless you delete an item sooner.</li>
+          <li><strong>Food photos</strong> are kept with the meal they belong to until you delete that meal or your account. A copy used only to produce an analysis is not kept longer than we need to return the result and handle a fault. Short-lived backup copies are deleted as backups rotate.</li>
+          <li><strong>Student email and verification details</strong> are kept while you use the Student plan and for a limited period afterwards, so we can show why the price was applied and handle a dispute.</li>
+          <li><strong>Purchase status</strong> is kept for the life of the subscription and for as long as tax, accounting or consumer law requires a record. Apple keeps its own payment records.</li>
+          <li><strong>Notification preferences</strong> are kept until you change them or delete the account.</li>
+          <li><strong>Diagnostic information</strong> is kept for a limited period and then deleted or reduced so that it does not identify you.</li>
+          <li><strong>Emails you send us</strong> are kept for as long as we need them to handle your request and keep a record of it.</li>
+        </ul>
+
+        <h2 id="deletion">Deleting your account</h2>
+        <p>You can delete your account in the app. When deletion completes, we delete or irreversibly anonymise the personal data tied to that account, except where we have to keep a limited record to meet a legal duty, such as a finance record of a purchase.</p>
+        <p>Deleting your account does not cancel an Apple subscription. Cancel that in your Apple ID settings if you do not want it to renew. Apple will still hold the payment information it collected as the seller.</p>
+        <p>If deletion in the app fails, email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a> from the address on the account and we will delete it for you.</p>
+
+        <h2 id="rights">Your rights</h2>
+        <p>Under UK GDPR you can ask us to:</p>
+        <ul>
+          <li>give you a copy of your personal data (access)</li>
+          <li>correct data that is wrong (rectification)</li>
+          <li>delete data (erasure)</li>
+          <li>limit how we use it (restriction)</li>
+          <li>give you, or someone you name, data you provided, in a portable form (portability)</li>
+          <li>stop processing based on legitimate interests (objection)</li>
+          <li>withdraw consent, where consent is the basis, without affecting earlier lawful use</li>
+        </ul>
+        <p>Email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a>. We may need to confirm it is you. We respond within one month. If a request is complex or you have sent several, we may take up to three months, and we will tell you if we need that time.</p>
+        <p>You can also complain to the Information Commissioner’s Office, the UK regulator for personal data, at <a href="https://ico.org.uk/make-a-complaint/" rel="noopener noreferrer">ico.org.uk/make-a-complaint</a>. We would like the chance to put things right first.</p>
+
+        <h2 id="children">Children</h2>
+        <p>MacroScan is not for children under 13, and we do not knowingly collect their personal data. If you are a parent or guardian and you believe a child under 13 has an account, email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a> and we will delete it.</p>
+
+        <h2 id="security">Security</h2>
+        <p>We protect personal data with measures appropriate to a consumer app, including encrypted connections and limits on who can access it. No online service can promise perfect security. Please keep your Apple or Google account secure, because that is how you sign in.</p>
+
+        <h2 id="website">This website</h2>
+        <p>getmacroscan.com is a static site. It does not use advertising or analytics cookies. If you use the theme control, your browser stores that choice on your device so the site can open in the same mode next time. That choice stays on your device.</p>
+        <p>If you email <a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a> or <a href="mailto:partners@getmacroscan.com">partners@getmacroscan.com</a>, we use your message and your email address to reply and to keep a record of the conversation. The website and the app have the same controller.</p>
+
+        <h2 id="changes">Changes</h2>
+        <p>We will post any change on this page and update the effective date. If a change materially affects how we use personal data, we will give you notice in the app or by email before it takes effect, where that is reasonable.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>Zeyad Abdo, trading as MacroScan<br>United Kingdom<br><a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+      </article>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="/index.html">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <g fill="#ffffff">
+              <rect x="6.6" y="13" width="2.3" height="6" rx="1.15"/>
+              <rect x="10.6" y="10" width="2.3" height="12" rx="1.15"/>
+              <rect x="14.85" y="12" width="2.3" height="8" rx="1.15"/>
+              <rect x="19.1" y="8.5" width="2.3" height="15" rx="1.15"/>
+              <rect x="23.3" y="11.5" width="2.3" height="9" rx="1.15"/>
+            </g>
+          </svg>
+          <span>MacroScan</span>
+        </a>
+        <p>Scan food, meals and barcodes. Log calories and macros. The halal check is free on every plan.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/privacy.html" aria-current="page">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/support.html">Support</a>
+        <a href="/index.html#partners">Partners</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© 2026 MacroScan</p>
+        <p>Zeyad Abdo, United Kingdom</p>
+        <p><a href="mailto:support@getmacroscan.com">support@getmacroscan.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/site.js"></script>
 </body>
 </html>
